@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 42 20% 96%;
+    --foreground: 40 28% 11%;
+    --card: 42 18% 98%;
+    --card-foreground: 40 28% 11%;
+    --popover: 42 18% 98%;
+    --popover-foreground: 40 28% 11%;
+    --primary: 142 38% 26%;
+    --primary-foreground: 42 30% 97%;
+    --secondary: 35 16% 90%;
+    --secondary-foreground: 40 25% 22%;
+    --muted: 40 10% 92%;
+    --muted-foreground: 40 8% 46%;
+    --accent: 35 45% 88%;
+    --accent-foreground: 35 40% 25%;
+    --destructive: 2 72% 40%;
+    --destructive-foreground: 42 30% 97%;
+    --border: 38 12% 84%;
+    --input: 38 12% 84%;
+    --ring: 142 38% 26%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 40 14% 7%;
+    --foreground: 40 10% 88%;
+    --card: 40 12% 10%;
+    --card-foreground: 40 10% 88%;
+    --popover: 40 12% 10%;
+    --popover-foreground: 40 10% 88%;
+    --primary: 142 42% 46%;
+    --primary-foreground: 40 14% 7%;
+    --secondary: 40 8% 18%;
+    --secondary-foreground: 40 10% 80%;
+    --muted: 40 7% 16%;
+    --muted-foreground: 40 5% 50%;
+    --accent: 35 22% 22%;
+    --accent-foreground: 35 28% 70%;
+    --destructive: 2 58% 48%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 7% 20%;
+    --input: 40 7% 20%;
+    --ring: 142 42% 46%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; box-sizing: border-box; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100dvh;
+  }
+  h1, h2 { font-family: 'DM Serif Display', Georgia, serif; line-height: 1.15; }
+}
+
+/* Species badges */
+.badge-pig    { background: hsl(340 45% 55% / .12); color: hsl(340 45% 45%); border-color: hsl(340 45% 55% / .25); }
+.badge-sheep  { background: hsl(210 40% 48% / .12); color: hsl(210 40% 38%); border-color: hsl(210 40% 48% / .25); }
+.badge-goat   { background: hsl(38 55% 42% / .12);  color: hsl(38 55% 32%);  border-color: hsl(38 55% 42% / .25);  }
+.dark .badge-pig    { color: hsl(340 55% 68%); border-color: hsl(340 55% 68% / .3); }
+.dark .badge-sheep  { color: hsl(210 50% 65%); border-color: hsl(210 50% 65% / .3); }
+.dark .badge-goat   { color: hsl(38 60% 62%);  border-color: hsl(38 60% 62% / .3); }
+
+/* Status badges */
+.badge-active   { background: hsl(142 45% 30% / .12); color: hsl(142 45% 28%); border-color: hsl(142 45% 30% / .3); }
+.badge-departed { background: hsl(30 55% 38% / .12);  color: hsl(30 55% 35%);  border-color: hsl(30 55% 38% / .3); }
+.badge-deceased { background: hsl(0 5% 40% / .12);    color: hsl(0 5% 40%);    border-color: hsl(0 5% 40% / .3);   }
+.badge-lost     { background: hsl(2 65% 42% / .12);   color: hsl(2 65% 38%);   border-color: hsl(2 65% 42% / .3);  }
+.dark .badge-active   { color: hsl(142 50% 50%); border-color: hsl(142 50% 50% / .3); }
+.dark .badge-departed { color: hsl(30 55% 58%);  border-color: hsl(30 55% 58% / .3); }
+.dark .badge-deceased { color: hsl(0 5% 58%);    border-color: hsl(0 5% 58% / .3); }
+.dark .badge-lost     { color: hsl(2 65% 60%);   border-color: hsl(2 65% 60% / .3); }
+
+/* Direction badges */
+.badge-on  { background: hsl(142 50% 30% / .12); color: hsl(142 50% 28%); border-color: hsl(142 50% 30% / .3); }
+.badge-off { background: hsl(20 65% 40% / .12);  color: hsl(20 65% 36%);  border-color: hsl(20 65% 40% / .3); }
+.dark .badge-on  { color: hsl(142 50% 52%); border-color: hsl(142 50% 52% / .3); }
+.dark .badge-off { color: hsl(20 65% 60%);  border-color: hsl(20 65% 60% / .3); }
+
+/* Standstill warning */
+.standstill-active { background: hsl(38 90% 50% / .12); color: hsl(38 80% 35%); border-color: hsl(38 90% 50% / .3); }
+.dark .standstill-active { color: hsl(38 90% 62%); border-color: hsl(38 90% 62% / .3); }
